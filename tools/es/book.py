@@ -97,3 +97,7 @@ HERO_TEXT = [
     "Conoce a la niña de siete años que desafió a una cadena de tiendas multimillonaria con una simple carta escrita a mano, a la científica ganadora del Premio Nobel cuyas investigaciones, rechazadas durante décadas, se convirtieron en una vacuna que salvó vidas, y a la mujer que se arriesgó a ser torturada y ejecutada para sacar en secreto su maestría bajo el régimen talibán.",
     "Son solo tres de las 37 mujeres extraordinarias que este libro celebra. En sus rostros y en sus caminos descubrimos un hilo común: una valentía que va más allá de la época y de las circunstancias. Este libro es una invitación a encontrar esa misma valentía dentro de ti.",
 ]
+
+# The Spanish title shown on every page. This wins over the title on the first line of the
+# manuscript (which still said "Retratos sin miedo" on 10 Dec 2026). Set to None to use the manuscript's.
+BOOK_TITLE = "Retratos sin temor"

@@ -18,7 +18,7 @@ The chapter files and _book.json are written by import_manuscript.py from the Wo
 """
 import os, re, sys, html, json, struct, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
-from book import SECTIONS, HERO_TEXT
+from book import SECTIONS, HERO_TEXT, BOOK_TITLE
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -40,7 +40,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="{body}">
 """
-VERSION = "9"
+VERSION = "10"
 
 def jpeg_size(path):
     with open(path, "rb") as f:
@@ -125,7 +125,7 @@ def main():
         for slug, name, title, scan, focus in plist:
             if len(people) < len(mtitles): title = mtitles[len(people)]
             people.append(dict(slug=slug, name=name, title=title, focus=focus, section=sname, sslug=sslug))
-    btitle = book.get("title", "Fearless Portraits")
+    btitle = BOOK_TITLE or book.get("title", "Fearless Portraits")
     bsub = book.get("subtitle", "Mujeres que se atrevieron a transformar el mundo")
     intro = read_chapter("introduccion")
 
