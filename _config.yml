@@ -1,3 +1,5 @@
 # Keep the build scripts and raw chapter text out of the published site.
 exclude:
   - tools
+  - README.md
+  - COPYRIGHT

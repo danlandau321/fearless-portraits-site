@@ -1,0 +1,97 @@
+# Dan Landau
+
+> Dan Landau is a self-taught artist and author who draws portraits in ink on vintage paper maps. His book, Fearless Portraits: Women Who Dared to Transform the World, pairs those portraits with the stories of 37 women who defied expectations and changed the world. The whole book is free to read on this site.
+
+This site may be read and quoted to answer questions about Dan Landau, his artwork and the book. Its contents are not offered as training data for AI models (see robots.txt).
+
+## The book
+
+- [Fearless Portraits, complete text and portraits](https://danlandau.net/en/): every chapter, grouped by section, each with its portrait
+- [Introduction](https://danlandau.net/en/introduction/): why the book exists and how the portraits are made
+- [Buy the book](https://danlandau.net/en/#buy): hardcover, and paperback on Amazon
+
+## The women in the book
+
+### Changemakers
+
+- [Kamryn Gardner](https://danlandau.net/en/kamryn-gardner/): First grader who took on Old Navy over the fake pockets on girls’ jeans, and won the company over. Portrait: Ink drawing of Kamryn Gardner on a map of Arkansas. Bentonville, her hometown, is located in the upper left corner of the map. She is holding a pair of jeans — with pockets of course.
+- [Iris Haq-Lukolyo](https://danlandau.net/en/iris-haq-lukolyo/): Fifth grader who spoke up when her class skipped over slavery, and whose published essay called on schools to teach the full history of America. Portrait: Ink drawing on a map of Pearland, Texas, Haq-Lukolyo’s hometown. She’s holding a copy of the magazine with her article in it.
+- [Dasia Taylor](https://danlandau.net/en/dasia-taylor/): Teen inventor of color-changing stitches that reveal an infected wound, a low-cost option for people without access to high-tech medicine. Portrait: Ink drawing of Dasia Taylor on a map of Iowa. Taylor’s hometown of Iowa City is located on the right side, where her neck meets her shoulder.
+- [Greta Thunberg](https://danlandau.net/en/greta-thunberg/): Swedish activist who, as a teenager, became the voice of a generation demanding that world leaders act on climate change. Portrait: Ink drawing of Greta Thunberg on a map of Sweden. Thunberg’s hair is styled in her trademark long braids.
+
+### Pathfinders
+
+- [Mimi Knoop](https://danlandau.net/en/mimi-knoop/): Pioneering professional skateboarder who fought for and won equal prize money for women at the X Games. Portrait: Ink drawing of Mimi Knoop on a map of San Diego, where she developed her skateboarding chops and went pro. She’s performing a frontside invert trick on the rim of a halfpipe.
+- [Brenda Landau](https://danlandau.net/en/brenda-landau/): Finance executive who rose from a small mountain town in Guatemala to a career as a respected leader in finance. Portrait: Ink drawing of Brenda Landau on a map of Guatemala.
+- [Lozen](https://danlandau.net/en/lozen/): Apache warrior and medicine woman who fought to defend her people and their homeland from US and Mexican forces. Portrait: Ink drawing of Lozen on an 1887 map of Arizona. The red on her shoulder is the San Carlos Reservation.
+- [Robin & Andréa McBride](https://danlandau.net/en/robin-andrea-mcbride/): Sisters who built McBride Sisters Wine Company into the largest Black-owned wine company in the US. Portrait: Ink drawing of Robin (left) and Andréa McBride (right) on map of California clasping wine glasses in their hands. Monterey, CA, where Andréa grew up and where some of their wine is from, is located on the right side of Robin.
+- [Fannie Rosenfeld](https://danlandau.net/en/fannie-rosenfeld/): Canadian Olympic gold medalist and multi-sport star, among the first women to compete in Olympic track and field. Portrait: Ink drawing of Fanny “Bobbie” Rosenfeld on a map of southern Ontario, Canada. Toronto, where she lived, is located where her lower torso is drawn. She is seated with her right hand resting on one of her many athletic trophies.
+- [The WASP](https://danlandau.net/en/wasp/): The Women’s Airforce Service Pilots, the more than 1,000 women who flew US military aircraft during World War II. Portrait: Ink drawing of WASP squadron leader, Betty Gillies, on a blueprint of a P-47 Thunderbolt fighter plane. The first pilot to fly for the WASP, she was also the first woman to fly the P-47.
+
+### Pioneers
+
+- [Kamala Harris](https://danlandau.net/en/kamala-harris/): First female Vice President of the United States. Portrait: Ink and colored pencil drawing of Kamala Harris on a map of the United States, giving her vice president victory speech.
+- [Michelle Howard](https://danlandau.net/en/michelle-howard/): Highest-ranking female officer in US Navy history, who led the task force that rescued Captain Phillips from Somali pirates, the story behind the Tom Hanks movie Captain Phillips. Portrait: Ink drawing of Admiral Michelle Howard on a map of Washington, D.C. The Pentagon, where she served for part of her career, is on her lapel. On her chest is a bright medley of colors, representing the many awards she earned for her distinguished service.
+- [Susan La Flesche Picotte](https://danlandau.net/en/susan-la-flesche-picotte/): First Native American woman to earn a medical degree, who devoted her life to caring for the Omaha people and built a hospital on their reservation. Portrait: Ink drawing of Dr. Susan La Flesche Picotte on an 1886 map of Nebraska. The Omaha Reservation she served is marked on the top right side of her head.
+- [Kate McCue](https://danlandau.net/en/kate-mccue/): First American woman to captain a mega cruise ship. Portrait: Ink drawing of cruise ship captain Kate McCue on a NOAA nautical chart of the waters around the eastern tip of Puerto Rico, an area that cruise ships often travel around.
+- [Janet Yellen](https://danlandau.net/en/janet-yellen/): Economist who was the first woman to lead the US Treasury and the Federal Reserve. Portrait: Ink and colored pencil drawing of Dr. Janet Yellen on a map of San Francisco. She’s wearing a purple jacket with her trademarked popped collar. The Federal Reserve Bank of San Francisco she presided over from 2004 – 2010 is on the right side of the map, just over her shoulder.
+
+### Innovators
+
+- [Alice Ball](https://danlandau.net/en/alice-ball/): Chemist who developed the first effective treatment for leprosy, the standard of care around the world for decades. Portrait: Ink drawing of Alice Ball on a map of Honolulu, Hawaii. The University of Hawaii where she worked is visible on the bridge of her nose.
+- [Margaret Hamilton](https://danlandau.net/en/margaret-hamilton/): Computer science pioneer who led the team that wrote the software for the Apollo moon landing, known as the mother of software engineering. Portrait: Ink drawing of Margaret Hamilton on a map of the Moon. She is standing next to a massive stack of binders holding the computer code she and her team wrote for the Apollo moon mission.
+- [Katalin Karikó](https://danlandau.net/en/katalin-kariko/): Nobel Prize-winning biochemist whose mRNA research made the COVID-19 vaccines possible. Portrait: Ink drawing of Dr. Katalin Karikó on a map of Philadelphia, PA. The University of Pennsylvania where she did much of her research is located near her chin.
+- [Chien-Shiung Wu](https://danlandau.net/en/chien-shiung-wu/): Experimental physicist, known as the “First Lady of Physics,” whose experiment overturned a fundamental law of physics. Portrait: Ink drawing of Dr. Chien-Shiung Wu on a map of Manhattan, New York City. Columbia University, where she worked, is located in the collar of her lab coat on the left side.
+
+### Visionaries
+
+- [Julia Cameron](https://danlandau.net/en/julia-cameron/): Author of The Artist’s Way, the bestselling guide that has helped millions of people reclaim their creativity. Portrait: Ink drawing of Julia Cameron on a map of New Mexico. Her home in Santa Fe is located on the right side of her head, on her hairline.
+- [Julia Margaret Cameron](https://danlandau.net/en/julia-margaret-cameron/): Victorian photographer who took up the camera at 48 and became known for her portraits of the leading figures of her era. Portrait: Ink drawing of Julia Margaret Cameron on a map of the Island of Wight, based on a self portrait she took. Her home in Freshwater is located on the left side, above her head.
+- [Anne Frank](https://danlandau.net/en/anne-frank/): Teenage diarist whose account of hiding from the Nazis has been read around the world. Portrait: Ink drawing of Anne Frank on a map of Amsterdam, Netherlands. The rooms where she and her family and the others spent 25 months hiding from the Nazis are now a museum and it is located to the left of her eyes.
+- [Michaela Goade](https://danlandau.net/en/michaela-goade/): First Native American illustrator to win the Caldecott Medal. Portrait: Ink drawing of Michaela Goade on a map of southeastern Alaska. She is holding an open copy of her book We Are Water Protectors. Sitka, which is both her current home and the ancestral home of her people, the Tlingit and Haida Indian Tribes of Alaska, is on the map, directly in her line of sight between her eyes and the open book.
+
+### Advocates
+
+- [Melissa Blake](https://danlandau.net/en/melissa-blake/): Writer and disability activist who turned online abuse about her appearance into a movement for disabled people to be seen. Portrait: Ink drawing of Melissa Blake on a map of her hometown of DeKalb, Illinois. The drawing is based on one of the three selfies she defiantly posted on social media after being told she was too ugly to be online.
+- [Allyson Felix](https://danlandau.net/en/allyson-felix/): Olympic champion sprinter whose public stand led Nike to protect the pay of pregnant athletes. Portrait: Ink and drawing of Allyson Felix on a map of Southern California. She is wearing her collection of running medals, with her C-section scar also visible on her abdomen. Her hometown of Los Angeles is visible among her medals.
+- [Shaymaa Ismaa’eel](https://danlandau.net/en/shaymaa-ismaaeel/): Woman who answered anti-Muslim protesters with a smile, in a viral photo about meeting hatred with kindness. Portrait: Ink drawing of Shaymaa Ismaa’eel flashing a bright smile and peace sign while wearing an orange hijab. She’s drawn on a map of Washington, DC, where she encountered the anti-Muslim protestors that inspired her smile.
+- [Alexandria Ocasio-Cortez](https://danlandau.net/en/alexandria-ocasio-cortez/): US Representative from New York and the youngest woman ever to serve in Congress, who called out misogyny on the House floor. Portrait: Ink drawing of Alexandria “AOC” Ocasio-Cortez on a map of New York City’s Bronx and Queens boroughs, where her district is located. She’s giving her famous floor speech calling out the misogyny in Congress. She’s wearing a bright red blazer with matching red lipstick — something she describes as her “war paint.”
+- [Megan Rapinoe](https://danlandau.net/en/megan-rapinoe/): World Cup-winning soccer star who led the fight that won equal pay for the US women’s national team. Portrait: Ink and colored pencil drawing of Megan Rapinoe with her trademark pink hair on a map of Paris, France, where she won her second FIFA Women’s World Cup in 2019.
+- [Jessica Wade](https://danlandau.net/en/jessica-wade/): Physicist who has written more than 2,000 Wikipedia articles about overlooked women scientists. Portrait: Ink drawing of Dr. Jessica Wade on a map of London, UK. Imperial College London, where Wade works as a researcher, is marked with a red dot in the bottom left quadrant.
+
+### Resisters
+
+- [Corrie ten Boom](https://danlandau.net/en/corrie-ten-boom/): Member of the Dutch resistance whose family helped about 800 Jews escape the Nazis, and later an evangelist and author. Portrait: Ink drawing of Corrie ten Boom on a map of the Dutch city of Haarlem. There is a red dot near her nose to mark the location of The Hiding Place, that is the home where she and her family hid Jews from the Nazis (and the title of her autobiography).
+- [Queen Esther](https://danlandau.net/en/queen-esther/): Biblical queen of Persia who risked her life to save the Jewish people from genocide. Portrait: Ink drawing of Queen Esther on an 1843 map of Persia and surrounding region. The portrait is based on 19th and early 20th century painter Kate Gardiner Hastings’ painting called “Esther.”
+- [Behishta Khairuddin](https://danlandau.net/en/behishta-khairuddin/): Student from Afghanistan who defied the Taliban’s ban on women’s education to earn a master’s degree in chemical engineering in secret. Portrait: Ink drawing of Behishta Khairuddin reading a textbook on a map of southwestern Asia, including her home country of Afghanistan and India. IIT-Madras is located on the southeastern coast of India just below book. The map lists the city as Madras, but it is now called Chennai.
+- [Amanda Nguyen](https://danlandau.net/en/amanda-nguyen/): Civil rights activist who won new legal protections for sexual assault survivors with the Survivors’ Bill of Rights Act. Portrait: Ink drawing of Amanda Nguyen on a map of Cambridge, Massachusetts. Harvard University where she went to school and was assaulted is located on her chin.
+
+### Reinventors
+
+- [Julia Hawkins](https://danlandau.net/en/julia-hawkins/): Centenarian sprinter who set a world record in the 100-meter dash for runners over 100. Portrait: Ink drawing of Julia Hawkins on a map of Baton Rouge, Louisiana, where she lived. She’s wearing a USA Track & Field shirt, racing bib, and her trademark flower tucked behind her ear as she runs. Louisiana State University Baton Rouge where Hawkins set her running records is on her arm, near the river.
+- [Maggie Kuhn](https://danlandau.net/en/maggie-kuhn/): Founder of the Gray Panthers, who fought age discrimination and helped end mandatory retirement in the US. Portrait: Ink drawing of Maggie Kuhn on a map of Philadelphia, Pennsylvania, where she lived and worked.
+- [Pat Smith](https://danlandau.net/en/pat-smith/): Grandmother known as “Action Nan,” whose weekly beach cleanups grew into a campaign that helped bring about the UK’s ban on plastic straws. Portrait: Ink drawing of Pat Smith picking up trash, on a map of Cornwall, UK.
+- [Masako Wakamiya](https://danlandau.net/en/masako-wakamiya/): One of the world’s oldest app developers, who taught herself to code in her 80s to build a game for older people. Portrait: Ink drawing of Masako Wakamiya on a map of Kanagawa, the prefecture she lives in, just south of Tokyo. She’s seated on the floor next to a traditional Japanese short-legged table with a laptop open on it.
+
+## About the author
+
+Dan Landau is a self-taught artist specializing in figurative works drawn on maps. His work has been published in outlets including The New York Times, HuffPost and The Nation, and is held in private collections around the world. He created Fearless Portraits for his daughters, to show them the limitless possibilities for their futures.
+
+Why maps: his subjects are drawn in ink on paper maps, and sometimes he cuts away parts of the map, leaving the drawing and the roads behind. Maps carry meaning: they represent places with special associations and help us get to know new ones, and he uses them as a metaphor for connection and exploration. Choosing the map is a crucial part of the process. The women in Fearless Portraits are each drawn on a map of a place connected to their story.
+
+- [Home page](https://danlandau.net/): about the book, press coverage and reader reviews, author biography, contact form
+- [Studio Notes on Substack](https://danlandau.substack.com): his sketchbook, covering what he is making, the process behind it, and what he thinks about while he draws
+
+## Selected press and published work
+
+- [New York Today: An Art Show Made of MetroCards](https://www.nytimes.com/2017/09/15/nyregion/new-york-today-single-fare-metrocards-art-vendy-awards.html): The New York Times, 2017. Coverage of the Single Fare show of art made on MetroCards
+- [Art on a Metrocard](https://www.huffpost.com/entry/art-on-a-metrocard_us_59bb2422e4b02c642e4a1538): HuffPost, 2017. Coverage of the Single Fare show of art made on MetroCards
+- [Princeton participates in international ‘Being Human’ festival with month of events](https://www.princeton.edu/news/2018/11/07/princeton-participates-international-being-human-festival-month-events): Princeton University, 2018. A paper-cutting class he taught for the festival
+- [Papercut Map Portraits — Dan Landau](https://www.allthingspaper.net/2018/02/paper-cut-map-portraits-dan-landau.html): All Things Paper, 2018. Feature on his cut-paper map portraits
+- [Creative People: Dan Landau](https://makesomethingmeaningful.org/creative-people-dan-landau/): Make Something Meaningful. Interview
+- [Lone Eagle Brewing spotlights local artists](https://www.mycentraljersey.com/story/life/arts/crafts-hobbies/2017/07/14/lone-eagle-brewing-spotlights-local-artists/462095001/): Courier News, 2017. Coverage of a show of work by local artists
+- [Snowboard design for Gilson Snow, a tribute to the town of Clinton, NJ](https://www.nj.com/news/2020/01/snowboard-designed-by-nj-artist-pays-tribute-to-clinton.html): NJ.com, 2020. News coverage of a snowboard he designed for Gilson Snow
+
+## Optional
+
+- [Sitemap](https://danlandau.net/sitemap.xml): every page on the site

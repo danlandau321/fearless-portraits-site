@@ -41,7 +41,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="{body}">
 """
-VERSION = "22"
+VERSION = "23"
 
 def jpeg_size(path):
     with open(path, "rb") as f:
@@ -115,8 +115,38 @@ def tile(p, A, T):
         page=p["page"], A=A, slug=p["slug"], of=T["portrait_of"], alt=E(p["title"]), name=E(p["name"]))
 
 def main():
-    for code in LANGS:
-        build(code)
+    people = {code: build(code) for code in LANGS}
+    sitemap()
+    llms(people["en"])
+
+def llms(people):
+    """Rewrite the chapter list inside llms.txt (the rest of that file is written by hand)."""
+    path = os.path.join(ROOT, "llms.txt"); s = open(path, encoding="utf-8").read()
+    start, end = "## The women in the book\n", "\n## About the author"
+    lines, sec = [], None
+    for p in people:
+        if p["section"] != sec:
+            sec = p["section"]; lines.append("\n### %s\n" % sec)
+        art = re.sub(r"[*_]", "", p.get("art", "")).strip()
+        lines.append("- [%s](https://danlandau.net/en/%s/): %s" % (p["name"], p["page"], " ".join(x for x in (p.get("about"), "Portrait: " + art if art else "") if x)))
+    s = s[:s.index(start) + len(start)] + "\n".join(lines) + "\n" + s[s.index(end):]
+    open(path, "w", encoding="utf-8").write(s)
+    print("llms.txt: %d chapters listed" % len(people))
+
+def sitemap():
+    """sitemap.xml for search engines: the home page plus every page of each edition that is not hidden."""
+    urls = ["https://danlandau.net/"]
+    for L in LANGS.values():
+        if L["hidden"]:
+            continue
+        out = os.path.join(ROOT, L["out"])
+        urls.append("https://danlandau.net/%s/" % L["out"])
+        urls += ["https://danlandau.net/%s/%s/" % (L["out"], d) for d in sorted(os.listdir(out))
+                 if os.path.isfile(os.path.join(out, d, "index.html"))]
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
+    print("sitemap: %d pages" % len(urls))
 
 def build(code):
     L = LANGS[code]; T = L["t"]; A = L["assets"]; O = LANGS[L["other"]]
@@ -140,9 +170,21 @@ def build(code):
                 '<meta property="og:url" content="%s">' % url,
                 '<meta property="og:image" content="%ses/%s">' % (SITE, image),
                 '<meta name="twitter:card" content="summary_large_image">'])
+            # structured labels for search engines and AI tools: what this page is, who wrote it, who it is about
+            me = {"@type": "Person", "name": "Dan Landau", "url": SITE}
+            bk = {"@type": "Book", "name": kw["book"], "author": me, "url": SITE + L["out"] + "/"}
+            if kw.get("about"):
+                ld = {"@type": "Article", "headline": kw["about"], "about": {"@type": "Person", "name": kw["about"]},
+                      "author": me, "isPartOf": bk, "description": desc}
+            elif path:
+                ld = {"@type": "Article", "headline": kw["title"], "author": me, "isPartOf": bk, "description": desc}
+            else:
+                ld = dict(bk, alternativeHeadline=kw.get("sub", ""), description=desc, isAccessibleForFree=True)
+            ld.update({"@context": "https://schema.org", "url": url, "image": "%ses/%s" % (SITE, image), "inLanguage": code})
+            meta += '\n<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
         # TEMPORARY accent picker: only added while accent-trial.js exists in the site folder
         trial = '<script src="%s../accent-trial.js"></script>' % kw["up"] if os.path.exists(os.path.join(ROOT, "accent-trial.js")) else ""
-        return HEAD.format(lang=code, assets=A, v=VERSION, meta=meta, trial=trial, **kw)
+        return HEAD.format(lang=code, assets=A, v=VERSION, meta=meta, trial=trial, title=kw.pop('title'), up=kw['up'], body=kw['body'])
     def switch(page, up, short):
         """link to the same page in the other language"""
         return '<a class="lang" href="{0}../{1}/{2}" lang="{1}" hreflang="{1}">{3}</a>'.format(
@@ -166,7 +208,7 @@ def build(code):
     def sitebar(up):
         """a full site bar for the top of chapter pages (scrolls away; the chapter bar under it stays put)"""
         if not L.get("menu"): return ""
-        return ('<header class="top site flow">\n  <a class="home" href="%s../" aria-label="danlandau.net"><img src="%s../images/logo.jpg" alt=""><span>Dan Landau</span></a>\n  %s\n</header>\n'
+        return ('<header class="top site flow">\n  <a class="home" href="%s../" aria-label="danlandau.net"><img src="%s../images/logo-s.jpg" alt="" width="34" height="34"><span>Dan Landau</span></a>\n  %s\n</header>\n'
                 % (up, up, sitemenu(up)))
     bp = os.path.join(HERE, L["chapters"], "_book.json")
     book = json.load(open(bp, encoding="utf-8")) if os.path.exists(bp) else {}
@@ -222,9 +264,9 @@ def build(code):
             for i, (t, u) in enumerate(buy["buttons"])))
     blurb = "\n".join("    <p>%s</p>" % inline(b) for b in (L["hero"] or book.get("blurb", [])))
     intro_link = '<p class="more"><a class="button" href="%s/">%s</a>%s</p>' % (L["intro"], T["read_intro"], BUYLINK) if intro else ""
-    page = head(title=E(btitle) + " · Dan Landau", up="", body="index", desc=bsub + ". " + (L["hero"] or [""])[0]) + """
+    page = head(book=btitle, title=E(btitle) + " · Dan Landau", up="", body="index", desc=bsub + ". " + (L["hero"] or [""])[0]) + """
 <header class="top site">
-  <a class="home" href="../" aria-label="danlandau.net"><img src="../images/logo.jpg" alt=""><span>Dan Landau</span></a>
+  <a class="home" href="../" aria-label="danlandau.net"><img src="../images/logo-s.jpg" alt="" width="34" height="34"><span>Dan Landau</span></a>
   {menu_and_switch}
 </header>
 <main>
@@ -276,7 +318,7 @@ document.addEventListener('keydown', function (e) {
 
     # introduction: its own page, and the stop before the first portrait
     if intro:
-        page = head(title=T["intro"] + " · " + E(btitle), up="../", body="chapter intro", path=L["intro"] + "/",
+        page = head(book=btitle, title=T["intro"] + " · " + E(btitle), up="../", body="chapter intro", path=L["intro"] + "/",
                     desc="%s to %s: %s, by Dan Landau." % (T["intro"], btitle, bsub)) + """
 {sitebar}<header class="top">
   <a class="back" href="../"><span aria-hidden="true">&larr;</span> {all}</a>
@@ -327,8 +369,10 @@ document.addEventListener('keydown', function (e) {
             text = '<p class="pending">%s</p>' % T["pending"]
 
         d1 = (ch or {}).get("artwork") or ""
-        page = head(title=E(p["title"]) + " · " + E(btitle), up="../", body="chapter", path=p["page"] + "/",
-                    image="img/%s.jpg" % p["slug"], desc="%s. %s" % (p["title"], d1)) + """
+        p["art"] = d1
+        p["about"] = L.get("about", {}).get(p["slug"], "")
+        page = head(book=btitle, about=p["name"], title=E(p["title"]) + " · " + E(btitle), up="../", body="chapter", path=p["page"] + "/",
+                    image="img/%s.jpg" % p["slug"], desc=("%s: %s %s" % (p["name"], p["about"], d1)) if p["about"] else "%s. %s" % (p["title"], d1)) + """
 {sitebar}<header class="top">
   <a class="back" href="../#{sslug}"><span aria-hidden="true">&larr;</span> {all}</a>
   <nav class="steps" aria-label="{nav}">
@@ -364,6 +408,7 @@ document.addEventListener('keydown', function (e) {
         d = os.path.join(OUT, p["page"]); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page)
     print("%s: built %d portraits (%d with text) in %s" % (code, len(people), done, OUT))
+    return people
 
 if __name__ == "__main__":
     main()

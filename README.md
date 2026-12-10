@@ -28,3 +28,14 @@ The three latest posts from my Substack appear in the Inside the Studio section.
 task on my Mac (`tools/substack_mac_job.sh`) runs `tools/substack_feed.py` to refresh them from
 the public feed and pushes the change. It runs from my Mac because Substack refuses requests
 from GitHub's servers.
+
+`robots.txt` welcomes search engines and AI answer tools but asks AI training crawlers to stay
+out. `sitemap.xml` is rewritten by `tools/es/build.py` on every build (hidden editions are left
+out). `llms.txt` is a short hand-written summary of the site for AI tools.
+
+## Copyright and AI training
+
+© Dan Landau. All rights reserved. The book's text, the portraits and the photographs are here so
+the book can be read at danlandau.net; they are not licensed for reuse. **No AI training:** nothing
+in this repository may be used to train, fine-tune or evaluate AI models, or be included in a
+dataset made for that purpose, without written permission. See `COPYRIGHT`.

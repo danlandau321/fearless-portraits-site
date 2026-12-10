@@ -1,7 +1,7 @@
 /* Spanish edition (danlandau.net/es). Standalone: does not use the main site's stylesheet. */
 :root {
 	--ink: #39454b;
-	--soft: #6b767c;
+	--soft: #59646a;
 	/* Off-white page (the Substack sign-up box's background) with a map-red accent.
 	   (--green and --green-dark are the accent colors; the names are left over from the old green.) */
 	--bg: #e8e4d7;
