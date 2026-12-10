@@ -62,7 +62,7 @@ SECTIONS = [
      "Lo arriesgaron todo cuando más importaba.", [
         ("corrie-ten-boom", "Corrie ten Boom", "Corrie ten Boom", "corrie ten boom.jpg", "50% 40%"),
         ("reina-ester", "La reina Ester", "La reina Ester", "esther.jpg", "50% 35%"),
-        ("behishta-khairuddin", "Behishta Khairuddin", "Behishta Khairuddin", "Behishta.jpg", "38% 35%"),
+        ("behishta-khairuddin", "Behishta Khairuddin", "Behishta Khairuddin", "Behishta.jpg", "38% 44%"),
         ("amanda-nguyen", "Amanda Nguyen", "Amanda Nguyen", "amanda n.jpg", "22% 35%"),
     ]),
     ("reinventoras", "Reinventoras",
@@ -89,15 +89,94 @@ THUMB_ZOOM = {
     "brenda-landau": 0.74,
     "megan-rapinoe": 0.78,
     "janet-yellen": 0.80,
+    "behishta-khairuddin": 0.86,
 }
 
 # Opening text on the grid page: a cut-down of the back-cover blurb (same wording as the
 # manuscript, with sentences removed). Set to None to use the manuscript's full blurb.
 HERO_TEXT = [
     "Conoce a la niña de siete años que desafió a una cadena de tiendas multimillonaria con una simple carta escrita a mano, a la científica ganadora del Premio Nobel cuyas investigaciones, rechazadas durante décadas, se convirtieron en una vacuna que salvó vidas, y a la mujer que se arriesgó a ser torturada y ejecutada para sacar en secreto su maestría bajo el régimen talibán.",
-    "Son solo tres de las 37 mujeres extraordinarias que este libro celebra. En sus rostros y en sus caminos descubrimos un hilo común: una valentía que va más allá de la época y de las circunstancias. Este libro es una invitación a encontrar esa misma valentía dentro de ti.",
+    "Son solo tres de las 37 mujeres extraordinarias que este libro celebra. En sus retratos y en sus caminos descubrimos un hilo común: una valentía que va más allá de la época y de las circunstancias. Este libro es una invitación a encontrar esa misma valentía dentro de ti.",
 ]
 
 # The Spanish title shown on every page. This wins over the title on the first line of the
 # manuscript (which still said "Retratos sin miedo" on 10 Dec 2026). Set to None to use the manuscript's.
 BOOK_TITLE = "Retratos sin temor"
+
+# ---------------------------------------------------------------------------------------------
+# English edition (/en). Same portraits, pictures and layout; only the words differ.
+# Its text lives in tools/es/chapters-en/ and it borrows the pictures and stylesheet from /es.
+
+# Names under the thumbnails where the English differs from the Spanish list above.
+EN_NAMES = {
+    "robin-andrea-mcbride": "Robin & Andréa McBride",
+    "wasp": "The WASP",
+    "anne-frank": "Anne Frank",
+    "reina-ester": "Queen Esther",
+}
+# Page addresses where the English differs (the picture files keep the names above).
+EN_SLUGS = {"reina-ester": "queen-esther"}
+
+EN_HERO_TEXT = [
+    "Meet the seven-year-old who challenged a billion-dollar retailer with just a handwritten letter, the Nobel Prize-winning scientist whose decades of rejected research became a lifesaving vaccine, and the woman who risked torture and execution to secretly earn her master's degree under Taliban rule.",
+    "These are just three of the 37 remarkable women celebrated in this book. In their portraits and their journeys, we discover a common thread of fearlessness that transcends time and circumstance. This book is an invitation to find the same courage within yourself.",
+]
+
+# Slips in the English Word manuscript, corrected on the way in (left: as typed, right: as shown).
+EN_FIXES = [
+    ("Kamryn Garder", "Kamryn Gardner"),
+    ("Katherine Karikó", "Katalin Karikó"),
+    ("Katalin Kariko ", "Katalin Karikó "),
+    ("Adm. Michelle Howard, USN, Retired", "Admiral Michelle Howard, USN Retired"),
+    ("Fannie “Bobby” Rosenfeld", "Fannie “Bobbie” Rosenfeld"),
+]
+
+LANGS = {
+    "es": dict(
+        hidden=True,    # True = pages tell search engines to stay away
+        menu=None,      # no site menu on the Spanish pages
+        out="es", chapters="chapters", assets="", other="en", intro="introduccion",
+        # Spanish: only the block at the bottom of the grid page, one button (Amazon, sold worldwide),
+        # and it says the printed book is in English. No top button, no line on the chapter pages.
+        buy=dict(title="Compra el libro", link=None, short=None,
+                 text="¿Quieres tener a estas mujeres extraordinarias en tus manos? El libro impreso está disponible en Amazon, en inglés.",
+                 buttons=[("Comprar el libro", "https://www.amazon.com/dp/B0GMNX4N43")]),
+        title=BOOK_TITLE, subtitle="Mujeres que se atrevieron a transformar el mundo", hero=HERO_TEXT,
+        names={}, slugs={}, fixes=[],
+        manuscript="~/Downloads/Retratos sin miedo - manuscrito en español.docx",
+        marks=dict(contents="Contenido", biblio="Bibliografía", intro="Introducción",
+                   blurb="Texto de contraportada", artwork="La obra"),
+        t=dict(intro="Introducción", read_intro="Leer la introducción", all="Todos los retratos",
+               prev="Anterior", next="Siguiente", first="Primer retrato", portrait_of="Retrato de",
+               nav="Retrato anterior y siguiente", switch="English", switch_short="EN",
+               book_alt="El libro Fearless Portraits, de Dan Landau, sobre una mesa de dibujo",
+               pending="El texto en español de este capítulo llegará pronto."),
+    ),
+    "en": dict(
+        hidden=False,   # English is public: search engines welcome, link previews when shared
+        # the site menu shown at the top of every reading page: (label, where it goes).
+        # "BOOK" = this language's grid page, "HOME" = the home page.
+        menu=[("Read", "BOOK"), ("Buy", "BOOK#buy"), ("Press", "HOME#press"), ("Author", "HOME#author"),
+              ("Studio", "HOME#studio"), ("Contact", "HOME#contact")],
+        out="en", chapters="chapters-en", assets="../es/", other="es", intro="introduction",
+        buy=dict(title="Buy the Book", link="Buy the book",
+                 # the line above the buy buttons at the end of a chapter; pages take turns through this list
+                 short=["These stories are better in your hands.",
+                        "Screens are fine. The book is better.",
+                        "Like these stories? They’re even better on paper.",
+                        "The portraits look better on paper. So do the stories."],
+                 text="Ready to meet these remarkable women? Available now in hardcover and on Amazon in paperback.",
+                 buttons=[("Buy hardcover", "https://shop.ingramspark.com/b/084?params=QTxOvkULoB9L9DqHoeCF1Fn27wyQS8N9NicilmgcP6k"),
+                          ("Buy paperback", "https://www.amazon.com/dp/B0GMNX4N43")]),
+        title="Fearless Portraits", subtitle="Women Who Dared to Transform the World", hero=EN_HERO_TEXT,
+        names=EN_NAMES, slugs=EN_SLUGS, fixes=EN_FIXES,
+        manuscript="~/Downloads/MANUSCRIPT - Fearless Portraits - final.docx",
+        marks=dict(contents="Table of Contents", biblio="Bibliography", intro="Introduction",
+                   blurb="Back cover blurb", artwork="Artwork"),
+        t=dict(intro="Introduction", read_intro="Read the introduction", all="All portraits",
+               prev="Previous", next="Next", first="First portrait", portrait_of="Portrait of",
+               nav="Previous and next portrait", switch="Español", switch_short="ES",
+               book_alt="The book Fearless Portraits, by Dan Landau, on a drawing table",
+               pending="The text of this chapter is coming soon."),
+    ),
+}
