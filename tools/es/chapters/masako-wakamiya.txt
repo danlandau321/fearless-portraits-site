@@ -1,0 +1,34 @@
+quote: “Nunca es una pérdida de tiempo intentar algo y fallar.”
+by: Masako “Ma-chan” Wakamiya (若宮正子)
+role: Desarrolladora de apps octogenaria
+artwork: Dibujo en tinta de Masako Wakamiya sobre un mapa de Kanagawa, la prefectura donde vive, justo al sur de Tokio. Está sentada en el piso junto a una mesa baja tradicional japonesa con una laptop abierta encima.
+---
+Masako “Ma-chan” Wakamiya tuvo su primera computadora cuando se jubiló de su carrera en un banco, en 1997. Con la computadora descubrió todo un mundo nuevo y disfrutaba mucho de la conexión y la comunidad que le daba internet: “¡A los 60 años, mi mundo se agrandó! ¡Me salieron alas!”.
+
+El interés de Wakamiya por la tecnología pasó de las computadoras a los celulares. Como era la experta en tecnología de su grupo, pasaba mucho tiempo ayudando a sus amigos y vecinos a usar sus teléfonos, y llegó a la conclusión de que a las personas mayores les cuesta usar los celulares y esas cosas porque las apps y los juegos están pensados casi siempre para gente joven: tienen letra pequeña, exigen jugar rápido o piden movimientos complicados al deslizar el dedo.
+
+Vio una oportunidad y pensó que una posible solución para que las personas mayores se sintieran más cómodas con sus aparatos sería una app diseñada para ellas. Así que, a los 82 años, se puso a crear una app para la gente de su edad. Se decidió por un juego basado en el festival anual de las muñecas de Japón (llamado Hinamatsuri).
+
+“Quería hacer juegos que nos permitieran a los mayores ganarles incluso a los jóvenes gracias a lo que sabemos, juegos distintos de los competitivos que exigen reflejos rápidos”, cuenta. “Al envejecer, la vista empeora y no podemos mover los dedos como quisiéramos. Este juego está diseñado para que hasta las personas con esos problemas lo puedan disfrutar.”
+
+Contactó al presidente de una empresa de desarrollo de apps que había conocido antes haciendo trabajo voluntario, y le presentó su idea. Él le contestó con una propuesta: que ella misma creara la app, y él le enseñaría por Skype.
+
+Como nunca ha sido de las que se echan para atrás ante un reto, Wakamiya se metió de lleno en el desarrollo de apps y aguantó seis meses difíciles hasta crear la app.
+
+“Fue especialmente difícil organizar toda la estructura de la app”, cuenta sobre el reto de aprender a programar. Además, casi todos los recursos que encontraba en internet para aprender estaban en inglés, lo que le sumaba otra capa de dificultad al proyecto.
+
+“Nunca es una pérdida de tiempo intentar algo y fallar”, dijo Wakamiya sobre los altibajos que vivió mientras aprendía a programar. “No te vas a morir ni a lastimar aunque las cosas no salgan bien. Lo mejor es disfrutar tus fracasos. Si fallas, fallas. ¿Qué tiene de malo?”
+
+El juego, llamado Hinadan, quedó listo justo a tiempo para el festival de las muñecas de 2017.
+
+En la app, los jugadores mueven unas muñecas, como en un rompecabezas, para ponerlas en el lugar que les corresponde según su papel (emperador, emperatriz, etc.). La app ya salió en cinco idiomas.
+
+Como tal vez era la desarrolladora de apps de más edad en el mundo, la noticia de su app se hizo viral.
+
+Tim Cook, director ejecutivo de Apple, la invitó a la conferencia anual de desarrolladores de Apple (la Worldwide Developers Conference), donde Wakamiya pudo conocerlo, y los dos platicaron sobre la app. “Fue como si estuviéramos platicando en una clase de programación”, contó sobre la experiencia.
+
+* * *
+
+Wakamiya nació en 1935 en Tokio, y la app es apenas el capítulo más reciente de su papel autoproclamado de “evangelista de la tecnología”, en el que anima a las personas mayores a usar la tecnología digital para enriquecer su vida. Difunde su mensaje con conferencias en Japón y en el extranjero, entre ellas una charla TEDx en Tokio y un discurso en una conferencia de la ONU en Nueva York. También ha escrito varios libros, la mayoría sobre cómo enseñarles tecnología a las personas mayores.
+
+Otra forma en que ha enseñado habilidades tecnológicas es algo que ella llama “arte en Excel”, que consiste en usar hojas de cálculo de Excel para crear diseños. “Excel parece difícil para las personas mayores. Pero se me ocurrió dibujar diseños usando sus funciones. Y me emocioné tanto que empecé a sacar un diseño nuevo tras otro”, cuenta.

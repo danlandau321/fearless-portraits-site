@@ -1,0 +1,32 @@
+quote: “¡Reivindicación! Me faltaba el aire. Me emocioné tanto que pensé que me iba a morir o algo así.”
+by: Dra. Katalin Karikó
+role: Bioquímica ganadora del Premio Nobel, pionera de la tecnología de ARNm que está detrás de las vacunas contra el COVID-19
+artwork: Dibujo en tinta de la Dra. Katalin Karikó sobre un mapa de Filadelfia, Pensilvania. La Universidad de Pensilvania, donde hizo gran parte de su investigación, está cerca de su barbilla.
+---
+Puesta en duda y después degradada por las autoridades académicas, sin becas para investigar y menospreciada por sus colegas, Katalin Karikó pasó cuatro décadas de lucha antes de dejar de ser una académica ignorada y convertirse en salvadora del mundo. Conoció el concepto del ARN mensajero (ARNm) cuando estudiaba la licenciatura, enseguida vio sus posibilidades y en 1978 empezó un doctorado en ese campo. Al final, su investigación fue la base de las vacunas contra el coronavirus de Pfizer/BioNTech y de Moderna.
+
+Karikó nació el 17 de enero de 1955 en Szolnok, Hungría. A los 30 años salió de la Hungría comunista con su esposo, su hija de dos años y 1,200 dólares cosidos dentro de un osito de peluche: el dinero que sacaron de vender el carro de la familia en el mercado negro. Siguió con su investigación en la Universidad Temple antes de pasarse a la Universidad de Pensilvania en 1989. Mientras tanto, las solicitudes de financiamiento rechazadas se le iban amontonando en el escritorio. Según ella, su investigación sobre el ARNm era “demasiado novedosa” para conseguir fondos.
+
+Para 1995, sus jefes en la universidad estaban perdiendo la paciencia porque no conseguía financiamiento, y le dieron a escoger algo humillante: irse o bajar de su prestigiosa plaza con posibilidad de titularidad a un puesto de profesora adjunta. Con la degradación venía un recorte considerable de sueldo. Esa misma semana le diagnosticaron cáncer.
+
+“Normalmente, en ese punto, la gente dice ‘adiós’ y se va, porque es horrible”, cuenta. Pero Karikó no era como la gente normal. Sin dejarse vencer por los reveses, siguió con su investigación con terquedad. Recuerda que un año se dio cuenta, en mayo, de que había trabajado todos los días de ese año, incluido el Año Nuevo, y que a veces hasta dormía en la oficina.
+
+Unos años después, un encuentro casual con Drew Weissman junto a una fotocopiadora cambió el rumbo de su carrera. Weissman, un inmunólogo respetado, se interesó por la investigación de Karikó. Y lo más importante: tenía fondos para financiar sus experimentos en su laboratorio. Esa colaboración “me dio optimismo y me mantuvo en pie”, dice Karikó. “Mi sueldo era más bajo que el del técnico que trabajaba a la par mía, pero Drew me apoyaba, y en eso me concentré.”
+
+En 2005, Karikó por fin logró un gran avance. En teoría, el ARNm era sencillo, pero en la práctica, inyectar ARNm sintético muchas veces provocaba reacciones desastrosas del sistema inmunitario. Karikó y Weissman descubrieron cómo meter el ARNm en las células a escondidas, sin que se activaran las alarmas. Eso abrió el camino para las vacunas y otras terapias futuras con ARNm.
+
+A pesar de ese éxito, en 2013 la Universidad de Pensilvania le dijo a Karikó que “no tenía el nivel para ser parte del profesorado”. Se fue a trabajar como vicepresidenta sénior en BioNTech, una empresa alemana de biotecnología que apenas empezaba. “Cuando les dije que me iba, se rieron de mí y me dijeron: ‘BioNTech ni siquiera tiene página web’.”
+
+Desde entonces, la investigación de toda su carrera ha sido la base de las vacunas contra el COVID-19, altamente eficaces, que desarrollaron Pfizer/BioNTech y Moderna.
+
+Cuando supo que la vacuna funcionaba, gritó: “¡Reivindicación!”. “Me faltaba el aire. Me emocioné tanto que pensé que me iba a morir o algo así. Nunca dudé de que iba a funcionar.”
+
+Lo celebró comiéndose una bolsa de manías cubiertas de chocolate.
+
+En 2023, Karikó y Weissman compartieron el Premio Nobel de Fisiología o Medicina por su investigación sobre el ARNm, “por sus descubrimientos sobre las modificaciones de las bases de nucleósidos que permitieron desarrollar vacunas de ARNm eficaces contra el COVID-19”.
+
+* * *
+
+El centro de la carrera de Karikó fue el ARNm, una molécula mensajera de una sola cadena que lleva las instrucciones del ADN desde el núcleo de la célula hasta los centros que fabrican proteínas, llamados ribosomas. Sin el ARNm, el ADN no serviría de nada, y por eso algunos le dicen al ARNm el “software de la vida”.
+
+El ARNm le da al cuerpo una forma de curarse a sí mismo, y es probable que su potencial vaya mucho más allá de la vacuna contra el COVID-19. En esa vacuna, el ARNm les indica a las células que fabriquen proteínas espiga inofensivas para preparar al sistema inmunitario para combatir las espigas del coronavirus. Entre otras posibilidades están nuevas vacunas, tratamientos contra el cáncer y contra enfermedades como la fibrosis quística.
