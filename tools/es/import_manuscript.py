@@ -1,22 +1,22 @@
 # -*- coding: utf-8 -*-
-"""Pulls the Spanish text out of the Word manuscript into tools/es/chapters/.
+"""Pulls the text out of a Word manuscript into tools/es/chapters/ (Spanish) or
+tools/es/chapters-en/ (English).
 
 Run from the repo root (macOS only, uses the built-in textutil):
-    python3 tools/es/import_manuscript.py "/path/to/Retratos sin miedo - manuscrito en español.docx"
+    python3 tools/es/import_manuscript.py es "/path/to/Retratos sin miedo - manuscrito en español.docx"
+    python3 tools/es/import_manuscript.py en "/path/to/MANUSCRIPT - Fearless Portraits - final.docx"
 then:
     python3 tools/es/build.py
 
-It writes one .txt per portrait, introduccion.txt, and _book.json (book title, back-cover
+It writes one .txt per portrait, the introduction, and _book.json (book title, back-cover
 blurb, section names and taglines, chapter titles). Section intros, dedication, closing thoughts,
 art process, acknowledgements and bibliography are deliberately not imported.
 """
 import os, re, sys, html, json, subprocess, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
-from book import SECTIONS
+from book import SECTIONS, LANGS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "chapters")
-DEFAULT = "~/Downloads/Retratos sin miedo - manuscrito en español.docx"
 
 def load_blocks(docx):
     tmp = os.path.join(tempfile.mkdtemp(), "ms.html")
@@ -88,17 +88,24 @@ def header(quote, who, artwork=None):
     return "\n".join(lines)
 
 def main():
-    docx = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else DEFAULT)
+    args = sys.argv[1:]
+    lang = args.pop(0) if args and args[0] in LANGS else "es"
+    L = LANGS[lang]; M = L["marks"]
+    OUT = os.path.join(HERE, L["chapters"])
+    docx = os.path.expanduser(args[0] if args else L["manuscript"])
     B = load_blocks(docx)
+    for b in B:
+        for old, new in L["fixes"]:
+            b["text"] = b["text"].replace(old, new); b["plain"] = b["plain"].replace(old, new)
     P = [b["plain"] for b in B]
-    toc0, toc1 = P.index("Contenido"), P.index("Bibliografía")
+    toc0, toc1 = P.index(M["contents"]), P.index(M["biblio"])
     toc = [t for t in P[toc0 + 1:toc1] if t]
     slugs = [p[0] for s in SECTIONS for p in s[3]]
     counts = [len(s[3]) for s in SECTIONS]
-    i_intro = toc.index("Introducción")
+    i_intro = toc.index(M["intro"])
     names = toc[i_intro + 1:]
     # walk the table of contents: section, its portraits, next section ...
-    plan, k = [("intro", "Introducción")], 0
+    plan, k = [("intro", M["intro"])], 0
     for n in counts:
         plan.append(("sec", names[k])); k += 1
         for _ in range(n):
@@ -118,7 +125,7 @@ def main():
     full = P[0].split(":", 1)
     book = dict(title=full[0].strip(), subtitle=(full[1].strip()[:1].upper() + full[1].strip()[1:]) if len(full) > 1 else "",
                 sections=[], titles=[])
-    b0 = P.index("Texto de contraportada")
+    b0 = P.index(M["blurb"])
     book["blurb"] = [b["text"] for b in B[b0 + 1:toc0] if b["plain"]]
     si = 0
     for n, (j, kind, title) in enumerate(pos[:-1]):
@@ -128,17 +135,17 @@ def main():
             book["sections"].append(dict(name=title, tagline=tag))
         elif kind == "intro":
             quote, who, rest = opening(seg)
-            open(os.path.join(OUT, "introduccion.txt"), "w", encoding="utf-8").write(
+            open(os.path.join(OUT, L["intro"] + ".txt"), "w", encoding="utf-8").write(
                 header(quote, who) + "\n---\n" + body_text(rest) + "\n")
         else:
             quote, who, rest = opening(seg)
-            a = next(i for i, b in enumerate(rest) if b["plain"].rstrip(":").strip() == "La obra")
+            a = next(i for i, b in enumerate(rest) if b["plain"].rstrip(":").strip() == M["artwork"])
             art = " ".join(b["text"] for b in rest[a + 1:] if b["plain"])
             open(os.path.join(OUT, slugs[si] + ".txt"), "w", encoding="utf-8").write(
                 header(quote, who, art) + "\n---\n" + body_text(rest[:a]) + "\n")
             book["titles"].append(title); si += 1
     json.dump(book, open(os.path.join(OUT, "_book.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("imported introduction + %d chapters, %d sections; title: %s" % (si, len(book["sections"]), book["title"]))
+    print(lang + ": imported introduction + %d chapters, %d sections; title: %s" % (si, len(book["sections"]), book["title"]))
 
 if __name__ == "__main__":
     main()
