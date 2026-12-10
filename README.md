@@ -24,6 +24,7 @@ Plain HTML and CSS, with a few lines of JavaScript and no frameworks. The home p
 `tools/es` (see the README there) and share one stylesheet, `es/es.css`. Hosted on GitHub Pages
 with a custom domain.
 
-The three latest posts from my Substack appear in the Inside the Studio section. A scheduled
-GitHub job (`.github/workflows/substack.yml`) runs `tools/substack_feed.py` once a day to
-refresh them from the public feed.
+The three latest posts from my Substack appear in the Inside the Studio section. A daily
+task on my Mac (`tools/substack_mac_job.sh`) runs `tools/substack_feed.py` to refresh them from
+the public feed and pushes the change. It runs from my Mac because Substack refuses requests
+from GitHub's servers.

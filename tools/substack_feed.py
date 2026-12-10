@@ -3,7 +3,7 @@
 
 Reads the public feed, saves a small copy of each post's picture in images/studio/, and rewrites
 the block between <!-- substack:start --> and <!-- substack:end --> in the home page.
-Runs once a day on GitHub (.github/workflows/substack.yml). To run it by hand from the repo root:
+Runs once a day on Dan's Mac (tools/substack_mac_job.sh). To run it by hand from the repo root:
     python tools/substack_feed.py          (needs: pip install pillow)
 If the feed can't be read, it changes nothing.
 """
