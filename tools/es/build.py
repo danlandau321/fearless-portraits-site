@@ -38,10 +38,16 @@ HEAD = """<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 <link rel="stylesheet" href="{up}{assets}es.css?v={v}">
 {trial}
-</head>
+{ga}</head>
 <body class="{body}">
 """
 VERSION = "23"
+# Google Analytics (property "danlandau.net"). Set GA_ID to "" to remove it from every book page; the home page has its own copy in index.html.
+GA_ID = "G-X912QQDC7L"
+GA = """<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '%s');</script>
+""" % (GA_ID, GA_ID) if GA_ID else ""
 
 def jpeg_size(path):
     with open(path, "rb") as f:
@@ -184,7 +190,7 @@ def build(code):
             meta += '\n<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
         # TEMPORARY accent picker: only added while accent-trial.js exists in the site folder
         trial = '<script src="%s../accent-trial.js"></script>' % kw["up"] if os.path.exists(os.path.join(ROOT, "accent-trial.js")) else ""
-        return HEAD.format(lang=code, assets=A, v=VERSION, meta=meta, trial=trial, title=kw.pop('title'), up=kw['up'], body=kw['body'])
+        return HEAD.format(lang=code, assets=A, v=VERSION, meta=meta, trial=trial, ga=GA, title=kw.pop('title'), up=kw['up'], body=kw['body'])
     def switch(page, up, short):
         """link to the same page in the other language"""
         return '<a class="lang" href="{0}../{1}/{2}" lang="{1}" hreflang="{1}">{3}</a>'.format(

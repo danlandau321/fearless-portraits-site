@@ -39,3 +39,6 @@ out). `llms.txt` is a short hand-written summary of the site for AI tools.
 the book can be read at danlandau.net; they are not licensed for reuse. **No AI training:** nothing
 in this repository may be used to train, fine-tune or evaluate AI models, or be included in a
 dataset made for that purpose, without written permission. See `COPYRIGHT`.
+
+Google Analytics (property "danlandau.net") is on every page: the home page carries the tag in
+`index.html`, and the book pages get it from `GA_ID` in `tools/es/build.py`.
