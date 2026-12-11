@@ -41,7 +41,7 @@ HEAD = """<!DOCTYPE html>
 {ga}</head>
 <body class="{body}">
 """
-VERSION = "24"
+VERSION = "25"
 # Google Analytics (property "danlandau.net"). Set GA_ID to "" to remove it from every book page; the home page has its own copy in index.html.
 GA_ID = "G-X912QQDC7L"
 GA = """<!-- Google Analytics -->
@@ -117,8 +117,8 @@ def opening_html(ch):
 
 def tile(p, A, T):
     return ('<a class="tile" href="{page}/"><span class="frame"><img src="{A}img/thumbs/{slug}.jpg" alt="{of} {alt}" '
-            'loading="lazy" width="640" height="640"></span><span class="name">{name}</span></a>').format(
-        page=p["page"], A=A, slug=p["slug"], of=T["portrait_of"], alt=E(p["title"]), name=E(p["name"]))
+            'loading="lazy" width="640" height="640"></span><span class="name">{name}</span><span class="go">{go}</span></a>').format(
+        go=E(T.get("read_story_group", T["read_story"]) if p["slug"] in ("wasp", "robin-andrea-mcbride") else T["read_story"]), page=p["page"], A=A, slug=p["slug"], of=T["portrait_of"], alt=E(p["title"]), name=E(p["name"]))
 
 def main():
     people = {code: build(code) for code in LANGS}
@@ -269,7 +269,10 @@ def build(code):
             '<a class="button%s" href="%s" target="_blank" rel="noopener noreferrer">%s</a>' % (" solid" if i == 0 else "", E(u), E(t))
             for i, (t, u) in enumerate(buy["buttons"])))
     blurb = "\n".join("    <p>%s</p>" % inline(b) for b in (L["hero"] or book.get("blurb", [])))
-    intro_link = '<p class="more"><a class="button" href="%s/">%s</a>%s</p>' % (L["intro"], T["read_intro"], BUYLINK) if intro else ""
+    # the top of the page only sells the book; the way in to reading is the bar above the portraits
+    intro_link = '<p class="more">%s</p>' % BUYLINK.strip() if BUYLINK else ""
+    start = '<a class="button" href="%s/">%s</a>' % (L["intro"], E(T["start_intro"])) if intro else ""
+    readbar = '<div class="readhint"><div><small>%s</small><p>%s</p></div>%s</div>\n' % (E(T["read_label"]), E(T["read_hint"]), start)
     page = head(book=btitle, title=E(btitle) + " · Dan Landau", up="", body="index", desc=bsub + ". " + (L["hero"] or [""])[0]) + """
 <header class="top site">
   <a class="home" href="../" aria-label="danlandau.net"><img src="../images/logo-s.jpg" alt="" width="34" height="34"><span>Dan Landau</span></a>
@@ -292,7 +295,7 @@ def build(code):
 {buyjs}
 </body>
 </html>
-""".format(buyjs=BUYJS + BURGERJS, title=E(btitle), sub=E(bsub), blurb=blurb, intro_link=intro_link, groups="\n".join(by_section),
+""".format(buyjs=BUYJS + BURGERJS, title=E(btitle), sub=E(bsub), blurb=blurb, intro_link=intro_link, groups=readbar + "\n".join(by_section),
            buy=BUY, A=A, book_alt=E(T["book_alt"]),
            menu_and_switch=(lambda m: m.replace("<button", switch("", "", False) + "<button", 1) if m else switch("", "", False))(sitemenu("")))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
