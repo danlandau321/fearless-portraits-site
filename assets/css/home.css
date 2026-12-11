@@ -132,6 +132,6 @@
 @media (hover: hover) { .post:hover img { transform: scale(1.04); } .post:hover .name { color: var(--green-dark); } }
 .buy.studio .embed { margin-top: 2.4em; }
 
-/* phones: Substack's sign-up box often loads blank in mobile browsers, so show a plain link to the sign-up page instead */
+/* phones and tablets, upright or sideways: Substack's sign-up box often loads blank in mobile browsers, so show a plain link to the sign-up page instead */
 .phone-sub { display: none; margin: 0; text-align: center; }
-@media (max-width: 699px) { .buy.studio .embed iframe { display: none; } .phone-sub { display: block; } }
+@media (max-width: 699px), (hover: none) and (pointer: coarse) { .buy.studio .embed iframe { display: none; } .phone-sub { display: block; } }
