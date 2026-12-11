@@ -129,14 +129,3 @@
 .post .when { display: block; margin-top: 0.5em; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
 @media (hover: hover) { .post:hover img { transform: scale(1.04); } .post:hover .name { color: var(--green-dark); } }
 .buy.studio .embed { margin-top: 2.4em; }
-
-/* longer About: "Why maps?" and selected press, under the photo and bio */
-.more-about { max-width: 1040px; margin: clamp(2em, 5vw, 3.5em) auto 0; display: grid; grid-template-columns: 1fr; gap: clamp(1.5em, 4vw, 3em); }
-@media (min-width: 800px) { .more-about { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); } }
-.more-about h3 { margin: 0 0 0.5em; font-family: var(--display); font-weight: 400; font-size: 1.9em; line-height: 1.1; }
-.more-about p { margin: 0 0 1em; }
-.more-about ul { list-style: none; margin: 0; padding: 0; }
-.more-about li { padding: 0.8em 0; border-top: 1px solid var(--line); }
-.more-about li a { display: block; color: var(--green-dark); font-weight: 600; text-decoration: none; }
-.more-about li a:hover { text-decoration: underline; }
-.more-about li span { display: block; font-size: 0.9em; color: var(--soft); }
