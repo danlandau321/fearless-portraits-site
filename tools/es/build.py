@@ -41,7 +41,7 @@ HEAD = """<!DOCTYPE html>
 {ga}</head>
 <body class="{body}">
 """
-VERSION = "23"
+VERSION = "24"
 # Google Analytics (property "danlandau.net"). Set GA_ID to "" to remove it from every book page; the home page has its own copy in index.html.
 GA_ID = "G-X912QQDC7L"
 GA = """<!-- Google Analytics -->
