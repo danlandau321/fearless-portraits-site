@@ -110,7 +110,7 @@ BOOK_TITLE = "Retratos sin temor"
 # Names under the thumbnails where the English differs from the Spanish list above.
 EN_NAMES = {
     "robin-andrea-mcbride": "Robin & Andréa McBride",
-    "wasp": "Women Airforce Service Pilots",
+    "wasp": "Women’s Airforce Service Pilots",
     "anne-frank": "Anne Frank",
     "reina-ester": "Queen Esther",
 }
@@ -144,7 +144,7 @@ EN_ABOUT = {
     "lozen": "Apache warrior and medicine woman who fought to defend her people and their homeland from US and Mexican forces.",
     "robin-andrea-mcbride": "Sisters who built McBride Sisters Wine Company into the largest Black-owned wine company in the US.",
     "fannie-rosenfeld": "Canadian Olympic gold medalist and multi-sport star, among the first women to compete in Olympic track and field.",
-    "wasp": "The Women Airforce Service Pilots, the more than 1,000 women who flew US military aircraft during World War II.",
+    "wasp": "The Women’s Airforce Service Pilots, the more than 1,000 women who flew US military aircraft during World War II.",
     "kamala-harris": "First female Vice President of the United States.",
     "michelle-howard": "Highest-ranking female officer in US Navy history, who led the task force that rescued Captain Phillips from Somali pirates, the story behind the Tom Hanks movie Captain Phillips.",
     "susan-la-flesche-picotte": "First Native American woman to earn a medical degree, who devoted her life to caring for the Omaha people and built a hospital on their reservation.",
